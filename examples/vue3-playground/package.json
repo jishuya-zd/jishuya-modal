@@ -1,0 +1,31 @@
+{
+  "name": "jishuya-modal-vue3-playground",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:arco": "vite --mode arco",
+    "dev:builtin": "vite --mode builtin",
+    "dev:element": "vite --mode element",
+    "dev:antd": "vite --mode antd",
+    "dev:vant": "vite --mode vant",
+    "dev:nutui": "vite --mode nutui",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@arco-design/web-vue": "^2.57.0",
+    "@nutui/nutui": "^4.3.6",
+    "ant-design-vue": "^4.2.6",
+    "element-plus": "^2.9.11",
+    "jishuya-modal": "file:../..",
+    "naive-ui": "^2.43.1",
+    "vant": "^4.9.19",
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.4",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.19"
+  }
+}

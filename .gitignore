@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.tgz
+
+examples/vue3-playground/node_modules/
+examples/vue3-playground/dist/
+
+*.log
+*.err.log
+playground-regression-failure.png
+naive-debug.*
+naive-fixed.png
+
+.DS_Store
+Thumbs.db

@@ -1,0 +1,64 @@
+{
+  "name": "jishuya-modal",
+  "version": "0.1.0",
+  "description": "A unified dialog API for Vue2 and Vue3 with UI-library adapter proxies.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./vue3": {
+      "types": "./dist/vue3/index.d.ts",
+      "import": "./dist/vue3/index.js"
+    },
+    "./vue2": {
+      "types": "./dist/vue2/index.d.ts",
+      "import": "./dist/vue2/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.zh-CN.md",
+    "docs"
+  ],
+  "scripts": {
+    "clean": "if exist dist rmdir /s /q dist",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test:core": "node ./scripts/test-core.mjs",
+    "install:playground": "npm --prefix ./examples/vue3-playground install",
+    "dev:playground": "npm --prefix ./examples/vue3-playground run dev",
+    "test:playground": "node ./scripts/test-playground.mjs",
+    "check:release": "node ./scripts/release-check.mjs",
+    "dev:playground:arco": "npm --prefix ./examples/vue3-playground run dev:arco",
+    "dev:playground:builtin": "npm --prefix ./examples/vue3-playground run dev:builtin",
+    "dev:playground:element": "npm --prefix ./examples/vue3-playground run dev:element",
+    "dev:playground:antd": "npm --prefix ./examples/vue3-playground run dev:antd",
+    "dev:playground:vant": "npm --prefix ./examples/vue3-playground run dev:vant",
+    "dev:playground:nutui": "npm --prefix ./examples/vue3-playground run dev:nutui",
+    "build:playground": "npm --prefix ./examples/vue3-playground run build"
+  },
+  "peerDependencies": {
+    "vue": "^2.6.14 || ^2.7.0 || ^3.2.0 || ^3.3.0 || ^3.4.0 || ^3.5.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.59.1",
+    "typescript": "^5.9.3",
+    "vue": "^3.5.0"
+  },
+  "keywords": [
+    "vue",
+    "modal",
+    "dialog",
+    "adapter",
+    "arco",
+    "element-plus",
+    "ant-design-vue"
+  ],
+  "license": "MIT"
+}
